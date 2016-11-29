@@ -19,3 +19,5 @@ Probeer een gratis en een betaald programma uit. Noteer voor beide de programma'
 - is het werken met het programma makkelijk of moeilijk?
 - kun je jouw Tiled map importeren in het programma?
 - wat krijg je als je je spel af hebt? een spel om in je browser te spelen? of een installatiebestand voor een Windows PC? Of nog iets anders?
+
+Noteer de antwoorden in een Word document en lever het bestand in via ItsLearning.
