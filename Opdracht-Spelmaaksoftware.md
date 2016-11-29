@@ -6,6 +6,7 @@ Bijvoorbeeld
 
 Je kunt ook een 2D spel maken door een programmeertaal te gebruiken, bijvoorbeeld:
 - HTML/CSS/Javascript - je schrijft dan alle code zelf
+- de youtube handleidingen van [dev tigris](https://www.youtube.com/playlist?list=PL9ZqDLjDY8PnEdPILwGwhi63r7eWot2TP)
 - Construct 2 ([scirra.com](https://www.scirra.com/)) - je maakt gebruik van een bestaande bibliotheek (library)
 - [Overzicht van veelgebruikte libraries](https://html5gameengine.com/)
 
