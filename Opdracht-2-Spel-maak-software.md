@@ -1,7 +1,7 @@
 # Onderzoek naar spel-maak-programma's
 Er zijn verschillende programma's verkrijgbaar waarmee je 2D spellen kunt maken zonder dat je hoeft te programmeren. 
 Bijvoorbeeld
-- Game Maker Studio ([yoyogames.com](https://www.yoyogames.com/gamemaker/studio2)) - volledige gratis versie / pro-versie 139 euro op Steam - <http://store.steampowered.com/app/214850/>
+- Game Maker Studio ([yoyogames.com](https://www.yoyogames.com/gamemaker/studio2)) - volledige gratis versie / pro-versie 139 euro op Steam - <http://store.steampowered.com/app/214850/>. Een goede youtube serie om je wegwijs te maken vind je hier: <https://www.youtube.com/watch?v=7XDcSXVUGsE>
 - Atomic Game Engine ([atomicgameengine.com](http://atomicgameengine.com/)) - gratis - beschikbaar voor Windows, Mac en Linux
 
 Je kunt ook een 2D spel maken door een programmeertaal te gebruiken, bijvoorbeeld:
